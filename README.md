@@ -1,4 +1,4 @@
-# 🍅 Tomato – Full-Stack Food Delivery Web App
+# 🍅 Tomato – Full-Stack Food Delivery Web App ::
 
 🚀 Just Launched!  
 **Tomato** is a modern, full-stack food delivery platform built with the **MERN stack** (MongoDB, Express.js, React, Node.js). It provides a seamless experience for users to browse, filter, and order delicious meals – complete with secure payments, real-time feedback, and responsive design.
